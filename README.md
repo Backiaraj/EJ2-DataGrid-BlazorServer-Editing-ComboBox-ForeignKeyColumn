@@ -36,14 +36,19 @@ This sample demonstrates how to edit a foreign key column in a Syncfusion [Blazo
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `EditComboBoxwithForeignKey.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd EJ2-DataGrid-BlazorServer-Editing-ComboBox-ForeignKeyColumn
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
