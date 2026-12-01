@@ -54,10 +54,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-`Pages/Home.razor` — contains the DataGrid implementation, sample data generation logic, foreign key editing configuration, and the `Order` and `EmployeeData` model definitions.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
